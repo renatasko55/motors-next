@@ -288,7 +288,7 @@ function initBookingForm() {
       form.setAttribute('hidden', '');
       successBox.removeAttribute('hidden');
     } catch (err) {
-      showError('Не удалось отправить заявку. Позвоните нам по телефону +375 (29) 113-76-89.');
+      showError('Не удалось отправить заявку. Позвоните нам по телефону +375 (29) 654-70-04.');
     } finally {
       submitBtn.disabled = false;
       submitBtn.textContent = originalBtnText;
